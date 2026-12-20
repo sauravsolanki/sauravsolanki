@@ -22,6 +22,8 @@ Machine learning engineer in Bangalore with 6+ years in product companies. At Su
 
 ## Real problems, solved myself
 
+I'm a problem solver first. With modern AI, one person can take a problem from everyday life all the way to a working product, so I keep building my own.
+
 ### Dash, an Android and iPhone app for my motorcycle
 
 [![Six views of the bike's round screen: route map, turn banner, trip stop, break reminder, fuel warning and a friend riding behind](https://sauravsolanki.github.io/static/images/dash-bike.png)](https://sauravsolanki.github.io/blog/building-dash)
